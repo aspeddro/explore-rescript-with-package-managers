@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "@rescript/react": "npm:@rescript/react@^0.15.0",
+    "rescript": "npm:rescript@^12.3.0"
+  }
+}

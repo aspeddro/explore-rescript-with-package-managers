@@ -1,0 +1,20 @@
+{
+  "name": "npm-basic",
+  "version": "0.0.0",
+  "scripts": {
+    "res:build": "rescript",
+    "res:clean": "rescript clean",
+    "res:dev": "rescript watch"
+  },
+  "keywords": [
+    "rescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@rescript/linux-x64": "https://pkg.pr.new/@rescript/linux-x64@8426",
+    "@rescript/react": "^0.15.0",
+    "@rescript/webapi": "github:aspeddro/experimental-rescript-webapi#v13",
+    "rescript": "https://pkg.pr.new/rescript@8436"
+  }
+}
