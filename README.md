@@ -1,6 +1,17 @@
 # Exploring ReScript with different package managers
 
-This repository contains minimal ReScript projects used to observe how ReScript builds and resolves dependencies under different JavaScript package managers and runtimes (npm, pnpm, Yarn, Bun, Deno).
+This repository contains minimal ReScript projects used to observe how ReScript builds and Language server resolves dependencies under different JavaScript package managers (npm, pnpm, Yarn, Bun, Deno).
+
+Status
+
+| Package Manager | Setup        | Build      | LSP        | Observations |
+|-----------------|--------------|------------|------------| ------------ |
+| Npm             |              |            |            |              |
+| Deno            |              |            |            |              |
+| Deno            |              |            |            |              |
+| pnpm basic      |              |            |            |              |
+| pnpm global     |              |            |            |              |
+| yarn plug play  |              |            |            |              |
 
 Projects
 
