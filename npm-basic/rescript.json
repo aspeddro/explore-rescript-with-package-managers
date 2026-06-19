@@ -10,12 +10,6 @@
   },
   "suffix": ".res.mjs",
   "compiler-flags": ["-w -33-44-8-26-27-110"],
-  "dependencies": ["@rescript/react", "@rescript/webapi"],
-  "jsx": { "version": 4 },
-  "editor": {
-    "autocomplete": {
-      "array": ["ArrayUtils"],
-      "Fastify.t": ["FastifyExt"]
-    }
-  }
+  "dependencies": ["@rescript/react"],
+  "jsx": { "version": 4 }
 }
