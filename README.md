@@ -5,11 +5,12 @@ This repository contains minimal ReScript projects used to observe how ReScript 
 Projects
 
 - `deno-with-package-json`
+  - Works as expected.
   - Observed: Deno creates a local `node_modules` directory (similar to npm) when a `package.json` is present.
-  - By default Deno stores dependencies in a global cache and only creates a local `node_modules` when your project has a `package.json`. You can control this with the `nodeModulesDir` option in `deno.json`.
 
 - `deno-without-package-json`
   - Observed: `deno x rescript` builds successfully for the base case. However, if you add a dependency, the build may fail because there is no local `node_modules` — Deno uses the global cache instead.
+  - Only works if add `"nodeModulesDir": "auto"` in `deno.json`
 
 - `npm-basic`
   - Works as expected.
