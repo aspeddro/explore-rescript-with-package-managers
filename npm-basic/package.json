@@ -13,6 +13,6 @@
   "license": "MIT",
   "dependencies": {
     "@rescript/react": "^0.15.0",
-    "rescript": "^12.3.0"
+    "rescript": "^12.3.1"
   }
 }

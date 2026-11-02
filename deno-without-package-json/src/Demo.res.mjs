@@ -3,4 +3,11 @@
 
 console.log("Hello, world!");
 
+function s(prim) {
+  return prim;
+}
+
+export {
+  s,
+}
 /*  Not a pure module */

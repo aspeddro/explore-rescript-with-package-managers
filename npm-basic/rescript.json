@@ -1,5 +1,6 @@
 {
   "name": "npm-basic",
+  "namespace": "CustomNamespace",
   "sources": {
     "dir": "src",
     "subdirs": true
